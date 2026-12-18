@@ -1,0 +1,6 @@
+{
+  "name": "Depo Palet Şeması",
+  "description": "1. ve 2. Etap kolon arası hücre kodları, palet ebatları ve lot numaraları için etkileşimli depo yerleşim haritası ve hızlı konum arama aracı.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
